@@ -1,0 +1,28 @@
+{
+  "author": "Mikko Virtanen",
+  "role": "Web & UI Opiskelija",
+  "updated": "2026-12-09",
+  "projects": [
+    {
+      "id": 1,
+      "title": "Responsiivinen Portfolio",
+      "tag": "Bootstrap 5",
+      "year": "2026",
+      "description": "Mukautettu aloitussivu Bootstrap 5 -ruudukolla, navigaatiolla ja modaali-ikkunalla."
+    },
+    {
+      "id": 2,
+      "title": "JSON-datan haku Fetch API:lla",
+      "tag": "JavaScript & JSON",
+      "year": "2026",
+      "description": "Dynaaminen tietojen haku ulkoisesta JSON-tiedostosta ja korttien renderöinti sivulle."
+    },
+    {
+      "id": 3,
+      "title": "Julkaisu GitHub Pagesissa",
+      "tag": "Git & GitHub",
+      "year": "2026",
+      "description": "Staattisen verkkosivuston julkaisu ja toimivuuden testaus eri päätelaitteilla."
+    }
+  ]
+}
